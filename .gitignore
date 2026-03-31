@@ -19,6 +19,9 @@
 **/tmp
 **/temp
 
+## local MCP config (contains secrets)
+.mcp.json
+
 ## test
 **/coverage
 
